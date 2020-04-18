@@ -22,6 +22,9 @@ localArticles/users/\<userid\>/\<articleid\>
 * user_reports: array of
     * user: ref to user at users/\<userid\>/
     * report: str
+---
+Tentative:
+* lastUpdatedTime (timestamp)
 
 # users
 users/\<userid\>/

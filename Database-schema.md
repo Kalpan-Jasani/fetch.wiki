@@ -6,6 +6,7 @@ personalBoards/\<userid\>/pboards/\<boardid\>
 * isPrivate: bool
 * queue: array of references to articles (MIGHT HAVE WRONG DATA RIGHT NOW)
 * timestamp: timestamp (when created. note: this does not exist in old boards, but new boards will have it, except those created by chrome extension)
+* imageURL: str
 ---
 Tentative:
 * lastUpdatedTime (timestamp)

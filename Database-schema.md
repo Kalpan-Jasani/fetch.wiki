@@ -7,10 +7,11 @@ personalBoards/\<userid\>/pboards/\<boardid\>
 * queue: array of references to articles (MIGHT HAVE WRONG DATA RIGHT NOW)
 * timestamp: timestamp (when created. note: this does not exist in old boards, but new boards will have it, except those created by chrome extension)
 * imageURL: str
+* lastSeenTime: timestamp (not in master yet)
+
 ---
 Tentative:
-* lastUpdatedTime (timestamp)
-* photoUrl: string (but url)
+* (none)
 
 # localArticles
 localArticles/users/\<userid\>/\<articleid\>
@@ -23,9 +24,10 @@ localArticles/users/\<userid\>/\<articleid\>
 * user_reports: array of
     * user: ref to user at users/\<userid\>/
     * report: str
+* lastSeenTime: timestamp (not in master yet)
 ---
 Tentative:
-* lastUpdatedTime (timestamp)
+* (none)
 
 # users
 users/\<userid\>/

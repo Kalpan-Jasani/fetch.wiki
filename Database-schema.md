@@ -31,6 +31,7 @@ Tentative:
 
 # users
 users/\<userid\>/
+* name: str (Might be empty if signed in with email and password)
 * email: str
 * blocked_users: array of references to /users/\<userid\> (MIGHT NOT BE PRESENT IN ALL RIGHT NOW, GENERATED WHEN BLOCKING SOMEONE)
 * articles_raised_eyebrow: array of references to community articles /communityArticles/\<community_article_id\>

@@ -40,6 +40,14 @@ users/\<userid\>/
 * pboardFollowing: array of personal board ids (IMPORTANT: NOT REFERENCES, JUST STORES IDS)
 * photoUrl: str (but url)
 * platform: str (Google/FB/etc.)
+
+sub collection
+* activities:
+  - user: ref to user related to this activity (for eg. new personal board added by this user)
+  - message: str (the content of the recent activity)
+  - link: str (relative url from app hashrouting root. So eg community-boards (site.com/#/community-boards). This is optional. This will be opened when user clicks on the activity)
+  - timestamp: date (when is this activity created)
+ 
 ---
 Note: might change the ids fields to store references instead, but can currently code based on how they are stored currently.
 

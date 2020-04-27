@@ -2,7 +2,7 @@
 personalBoards/\<userid\>/pboards/\<boardid\>
 * articles: array of reference objects to local articles
 * boardName: str
-* followers: array of references to users/\<userid\>
+* followers: array of userids
 * isPrivate: bool
 * queue: array of references to articles (MIGHT HAVE WRONG DATA RIGHT NOW)
 * timestamp: timestamp (when created. note: this does not exist in old boards, but new boards will have it, except those created by chrome extension)

@@ -55,9 +55,6 @@ Note: might change the ids fields to store references instead, but can currently
 communityArticles/\<article id\>
 * name: str
 * eyebrow: number (integer "like" count) (ONLY EXISTS IN SOME, USE `users_eyebrows` INSTEAD WHICH IS AN ARRAY)
-* comments: array of
-    * user: references to users at /users/\<userid\>
-    * comment_str: str
 * communities: array of references to community boards at /communityBoards/\<community board id\> (note: this might be empty for some articles, but it will still be defined)
 * notes: str (notes for this article)
 * time: timestamp (time of creation of this article. NOT THE LAST UPDATED TIME)
@@ -68,6 +65,15 @@ communityArticles/\<article id\>
 ---
 Note: might change only id fields to store refs
 Note: users_eyebrows is correct name, NOT user_eyebrows
+
+# comments
+communityArticles/\<article id\>/comments/\<comment id\>
+* comment: str
+* edited: bool of if the comment has been edited since first posted
+* name: str of the name of the user that put the comment
+* photoURL: str of the url for the avatar in the comment
+* timestamp: Date object of when the comment was posted
+* userid: str of the uid that posted the comment
 
 # communityBoards
 communityBoards/\<boardid\>
